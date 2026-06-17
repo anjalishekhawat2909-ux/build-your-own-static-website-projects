@@ -1,0 +1,205 @@
+
+.home-page-bg-image {
+    background-image: url('https://d2clawv67efefq.cloudfront.net/ccbp-static-website/software-developer-img.png');
+    background-position: center;
+    background-size: cover;
+    width: 100vw;
+    height: 60vh;
+}
+
+.home-page-bottom-card {
+    background-color: White;
+    font-family: "Bree Serif";
+    text-align: center;
+    height: 100px;
+    padding: 30px;
+}
+
+.home-page-bottom-card-image {
+    width: 150px;
+    height: 100px;
+    margin: 5px;
+}
+
+.home-page-bottom-card-heading {
+    color: #183b56;
+    font-size: 20px;
+}
+
+.home-page-bottom-card-paragraph {
+    color: #616e7c;
+    font-size: 15px;
+}
+
+.tech-bg-container {
+    background-image: url(https://d2clawv67efefq.cloudfront.net/ccbp-static-website/arvrbg.png);
+    background-position: center;
+    background-size: cover;
+    width: 100vw;
+    height: 100vh;
+}
+
+.tech-card-container {
+    background-color: #ffffff;
+    padding: 20px;
+    border-style: solid;
+    border-radius: 12px 12px 0px 0px;
+    border-width: 0px;
+}
+
+.tech-card-heading {
+    color: #5752ab;
+    font-family: "Bree Serif";
+    font-size: 25px;
+}
+
+.tech-card-description {
+    color: #323f4b;
+    font-size: 20px;
+    font-family: "Roboto";
+}
+
+.button {
+    border-style: solid;
+    border-radius: 5px 5px 5px 5px;
+    border-color: #d7dfe9;
+    font-family: "Roboto";
+    padding: 5px 20px;
+    margin-left: 5px;
+    margin-right: 5px;
+    font-size: 15px;
+}
+
+.button-white {
+    color: #171f46;
+    background-color: #ffffff;
+}
+
+.diwali-top-section {
+    background-image: url("https://d2clawv67efefq.cloudfront.net/ccbp-static-website/diwali-bg.png");
+    height: 30vh;
+    background-size: cover;
+}
+
+.diwali-top-section-heading {
+    color: white;
+    font-family: "Caveat";
+    font-size: 36px;
+    width: 200px;
+    padding: 20px;
+}
+
+.diwali-bottom-section {
+    text-align: center;
+    background-color: #e6f6ff;
+    padding: 15px;
+}
+
+.diwali-card-item {
+    text-align: center;
+    background-color: white;
+    width: 140px;
+    border-radius: 9px;
+    padding: 16px;
+    margin: 15px;
+}
+
+.diwali-card-image {
+    height: 64px;
+    width: 64px;
+}
+
+.diwali-card-name {
+    color: #616e7c;
+    font-family: "Roboto";
+    font-size: 12px;
+    font-weight: normal;
+}
+
+.diwali-card-price {
+    color: #323f4b;
+    font-family: "Roboto";
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.main-container {
+    background-image: url(https://d2clawv67efefq.cloudfront.net/ccbp-static-website/foodbg.png);
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    width: 100vw;
+}
+
+.box {
+    padding: 30px 10px;
+    background-color: #f6c56e;
+    border-style: solid;
+    border-radius: 12px 12px 0px 0px;
+    border-width: 0px;
+}
+
+.main-heading {
+    font-family: "Bree Serif";
+    color: #323f4b;
+    font-size: 30px;
+
+}
+
+.paragraph {
+    font-family: "Roboto";
+    font-size: 15px;
+    color: #323f4b;
+    font-weight: bold;
+
+}
+
+.button {
+    font-family: "Roboto";
+    background-color: #ffffff;
+    border-style: solid;
+    border-width: 0px;
+    border-radius: 10px 10px 10px 10px;
+    padding: 10px 20px;
+}
+
+.news-bg-container {
+    background-image: url(https://d2clawv67efefq.cloudfront.net/ccbp-static-website/newsbg.png);
+    background-position: center;
+    background-size: cover;
+    width: 100vw;
+    height: 100vh;
+}
+
+.news-card-container {
+    background-color: #ffffff;
+    border-style: solid;
+    border-radius: 12px 12px 0px 0px;
+    border-width: 0px;
+    font-family: "Roboto";
+    padding: 38px;
+}
+
+.heading {
+    color: #7b8794;
+    font-size: 12px;
+}
+
+.paragraph-1 {
+    font-size: 20px;
+}
+
+.paragraph-2 {
+    font-size: 12px;
+    color: #7b8794;
+}
+
+.button-news {
+    border-style: solid;
+    border-radius: 5px;
+    border-width: 0px;
+    padding: 5px 15px;
+    color: #ffffff;
+    background-color: #323f4b;
+    font-size: 15px;
+}
